@@ -3,7 +3,8 @@
 
 #### Multi-line text strings
 ```sql
-UPDATE test SET values = 'one
+UPDATE test
+SET values = 'one
 two
 three';
 ```
