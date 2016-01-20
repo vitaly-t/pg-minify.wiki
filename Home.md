@@ -5,8 +5,8 @@
 ```sql
 UPDATE test
 SET values = 'one
-two
-three';
+              two
+              three';
 ```
 are concatenated with `\n`, injecting `E` in front, if it is not there:
 ```sql
