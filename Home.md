@@ -1,4 +1,5 @@
-## Advanced minification examples
+## Advanced Examples
+
 
 #### Multi-line text strings
 ```sql
