@@ -16,9 +16,9 @@ Also, the first string is trimmed on the right (removing tabs and spaces), the l
 
 #### Tabs in text blocks
 ```sql
-SELECT 'first   second   third'
+SELECT '   first   second   third   '
 ```
 are replaced with `\t`, injecting `E` in front, if it is not there:
 ```sql
-SELECT E'first\tsecond\tthird'
+SELECT E'\tfirst\tsecond\tthird\t'
 ```
