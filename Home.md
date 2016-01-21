@@ -1,7 +1,7 @@
 ## Advanced Examples
 
 
-#### Multi-line text strings
+#### Multi-line text blocks
 ```sql
 UPDATE test
 SET values = 'one
@@ -13,3 +13,12 @@ are concatenated with `\n`, injecting `E` in front, if it is not there:
 UPDATE test SET values = E'one\ntwo\nthree';
 ```
 Also, the first string is trimmed on the right (removing tabs and spaces), the last one is trimmed on the left, and all strings in between are trimmed on both sides.
+
+#### Tabs in text blocks
+```sql
+SELECT 'first   second   third'
+```
+are replaced with `\t`, injecting `E` in front, if it is not there:
+```sql
+SELECT E'first\tsecond\tthird'
+```
