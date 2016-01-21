@@ -1,6 +1,6 @@
 ## Advanced Examples
 
-This library can correctly minify SQL of any complexity, including text blocks with line breaks and tabs in them, as shown in the examples below.
+Initially created to be a dependency within [pg-promise](https://github.com/vitaly-t/pg-promise), this library can correctly minify SQL of any complexity, including text blocks with line breaks and tabs in them, as shown in the examples below.
 
 #### Multi-line text blocks
 ```sql
@@ -22,4 +22,27 @@ SELECT '   first   second   third   '
 are replaced with `\t`, injecting `E` in front, if it is not there:
 ```sql
 SELECT E'\tfirst\tsecond\tthird\t'
+```
+
+#### Conclusion
+
+With the help of this library you can focus on implementing and documenting your queries as external files:
+
+```sql
+/*
+    Test query that inserts a whole text document.
+*/
+
+INSERT INTO documents(id, content)
+VALUES(${id}, -- inserting a whole text document here:
+'
+	Text starts with a line break,
+	with a tab inside text:	,
+	ending with another line break.
+');
+```
+
+that will be minified into:
+```sql
+INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,\nwith a tab inside text:\t,\nending with another line break.\n');
 ```
