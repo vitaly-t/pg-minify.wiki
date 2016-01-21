@@ -1,5 +1,6 @@
 ## Advanced Examples
 
+This library can correctly minify SQL of any complexity, including text blocks with line breaks and tabs in them, as shown in the examples below.
 
 #### Multi-line text blocks
 ```sql
