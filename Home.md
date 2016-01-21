@@ -42,7 +42,7 @@ VALUES(${id}, -- inserting a whole text document here:
 ');
 ```
 
-that will be minified into:
+that will be minified into a single-line query:
 ```sql
 INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,
 \nwith a tab inside text:\t,\nending with another line break.\n');
