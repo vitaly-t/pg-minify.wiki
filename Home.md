@@ -44,5 +44,6 @@ VALUES(${id}, -- inserting a whole text document here:
 
 that will be minified into:
 ```sql
-INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,\nwith a tab inside text:\t,\nending with another line break.\n');
+INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,
+\nwith a tab inside text:\t,\nending with another line break.\n');
 ```
