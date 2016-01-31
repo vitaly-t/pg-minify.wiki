@@ -48,7 +48,7 @@ INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line bre
 \nwith a tab inside text:\t,\nending with another line break.\n');
 ```
 
-or even smaller with the [compress] option set:
+or even shorter with option [compress] set:
 
 ```sql
 INSERT INTO documents(id,content)VALUES(${id},E'\nText starts with a line break,
