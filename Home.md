@@ -33,8 +33,8 @@ With the help of this library you can focus on implementing and documenting your
     Test query that inserts a whole text document.
 */
 
-INSERT INTO documents(id, content)
-VALUES(${id}, -- inserting a whole text document here:
+INSERT INTO documents (id, content)
+VALUES (${id}, -- inserting a whole text document here:
 '
 	Text starts with a line break,
 	with a tab inside text:	,
@@ -44,7 +44,7 @@ VALUES(${id}, -- inserting a whole text document here:
 
 that will be minified into a single-line query:
 ```sql
-INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,
+INSERT INTO documents (id, content) VALUES (${id}, E'\nText starts with a line break,
 \nwith a tab inside text:\t,\nending with another line break.\n');
 ```
 
