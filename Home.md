@@ -47,3 +47,12 @@ that will be minified into a single-line query:
 INSERT INTO documents(id, content) VALUES(${id}, E'\nText starts with a line break,
 \nwith a tab inside text:\t,\nending with another line break.\n');
 ```
+
+or even smaller with the [compress] option set:
+
+```sql
+INSERT INTO documents(id,content)VALUES(${id},E'\nText starts with a line break,
+\nwith a tab inside text:\t,\nending with another line break.\n');
+```
+
+[compress]:https://github.com/vitaly-t/pg-minify#optionscompress--boolean
