@@ -1,6 +1,6 @@
 ## Advanced Examples
 
-Initially created to be a dependency within [pg-promise](https://github.com/vitaly-t/pg-promise), this library can correctly minify SQL of any complexity, including text blocks with line breaks and tabs in them, as shown in the examples below.
+This library can correctly minify and compress a PostgreSQL script of any size or complexity, including text blocks with line breaks and tabs in them, as shown in the examples below.
 
 #### Multi-line text blocks
 ```sql
