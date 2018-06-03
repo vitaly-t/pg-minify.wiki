@@ -17,7 +17,7 @@ After compression it will be:
 SELECT*FROM table WHERE col=$(prop)ORDER BY col
 ```
 
-And if variable `$(prop)` represents a number, it will fused with the `ORDER` clause, producing an invalid SQL.
+And if variable `$(prop)` represents a number, it will be fused with the `ORDER` clause, producing an invalid SQL.
 
 This happens because in regular SQL symbol `)` never needs a space after it, so it is compressed.
 
