@@ -38,3 +38,8 @@ The following variable syntax may result in breaking dynamic SQL after compressi
 * `$/prop/`
 
 because symbols `)`, `]`, `>` and `/` do not need a space after them within the regular SQL syntax.
+
+## Conclusion
+
+When writing external SQL files, best is to always use variables syntax that won't create problems
+related to SQL compression, i.e. either `$1, $2,...` or `${prop1}, ${prop2},...` syntax.
