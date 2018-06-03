@@ -7,5 +7,15 @@ removing spaces around variables, which in turn may change the SQL after the var
 
 Example:
 
+```sql
+SELECT * FROM table WHERE col = $(prop) ORDER BY
+```
 
+After compression it will be:
+
+```sql
+SELECT*FROM table WHERE col=$(prop)ORDER BY
+```
+
+And if variable `$(prop)` represents a number, it will fused with the `ORDER` clause, producing an invalid SQL.
 
