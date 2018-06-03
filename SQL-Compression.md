@@ -5,7 +5,7 @@ However, while the default minification is always a safe operation, compression 
 Pseudo SQL is what contains dynamic variables inside, which depending on the syntax may result in compression
 removing spaces around variables, which in turn may change the SQL after the variable values are injected.
 
-Example:
+**Example:**
 
 ```sql
 SELECT * FROM table WHERE col = $(prop) ORDER BY
