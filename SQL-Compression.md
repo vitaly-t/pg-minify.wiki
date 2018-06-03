@@ -19,3 +19,4 @@ SELECT*FROM table WHERE col=$(prop)ORDER BY
 
 And if variable `$(prop)` represents a number, it will fused with the `ORDER` clause, producing an invalid SQL.
 
+This happens because in regular SQL symbol `)` never needs a space after it.
