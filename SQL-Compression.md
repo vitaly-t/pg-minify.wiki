@@ -20,3 +20,19 @@ SELECT*FROM table WHERE col=$(prop)ORDER BY
 And if variable `$(prop)` represents a number, it will fused with the `ORDER` clause, producing an invalid SQL.
 
 This happens because in regular SQL symbol `)` never needs a space after it.
+
+## SQL Variables compatible with SQL compression
+
+The following variable syntax inside SQL is safe to be used with SQL compression:
+
+* `$1, $2, ...`
+* `${prop1}, ${prop2},...`
+
+## SQL Variables incompatible with SQL compression
+
+The following variable syntax may result in breaking dynamic SQL after compression:
+
+* `$(prop)`
+* `$[prop]`
+* `$<prop>`
+* `$/prop/`
