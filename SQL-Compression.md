@@ -1,8 +1,8 @@
 In addition to minification, this library can compress SQL, by removing all unnecessary white spaces.
 
-However, while the default minification is always a safe operation, compression may be not when applied to pseudo-SQL.
+However, while the default minification is always a safe operation, compression may not always be when applied to pseudo-SQL.
 
-Pseudo SQL is what contains dynamic variables inside, which depending on the syntax may result in compression
+Pseudo SQL is what contains dynamic variables inside, which depending on the syntax, may result in compression
 removing spaces around variables, which in turn may invalidate the SQL after the variable values are injected.
 
 **Example:**
@@ -19,7 +19,7 @@ SELECT*FROM table WHERE col=$(prop)ORDER BY col
 
 And if variable `$(prop)` represents a number, it will be fused with the `ORDER` clause, producing an invalid SQL.
 
-This happens because in regular SQL symbol `)` never needs a space after it, so it is compressed.
+This happens because in regular SQL symbol `)` never needs a space after it, so it is removed.
 
 ## Variables syntax compatible with compression
 
