@@ -1,6 +1,6 @@
 In addition to minification, this library can compress SQL, by removing all unnecessary white spaces.
 
-However, while the default minification is always a safe operation, compression may not always be when applied to pseudo-SQL.
+However, while the default minification is always a safe operation, compression may not always be, when applied to pseudo-SQL.
 
 Pseudo SQL is what contains dynamic variables inside, which depending on the syntax, may result in compression
 removing spaces around variables, which in turn may invalidate the SQL after the variable values are injected.
